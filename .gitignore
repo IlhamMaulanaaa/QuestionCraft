@@ -1,0 +1,124 @@
+#-------------------------
+# Operating Specific Junk Files
+#-------------------------
+
+# OS X
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Windows Installer files
+*.cab
+*.msi
+*.msm
+*.msp
+
+# Windows shortcuts
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+
+#-------------------------
+# Environment Files
+#-------------------------
+# File .env berisi konfigurasi lokal masing-masing anggota tim.
+# JANGAN pernah commit file ini ke repository!
+# Gunakan .env.example sebagai template.
+.env
+.vagrant
+Vagrantfile
+
+#-------------------------
+# Composer Dependencies
+#-------------------------
+# Folder vendor/ tidak perlu di-commit karena bisa
+# di-generate ulang dengan `composer install`
+vendor/
+
+#-------------------------
+# Writable (Cache, Logs, Session, Uploads)
+#-------------------------
+/writable/cache/*
+!/writable/cache/index.html
+!/writable/cache/.gitkeep
+
+/writable/logs/*
+!/writable/logs/index.html
+!/writable/logs/.gitkeep
+
+/writable/session/*
+!/writable/session/index.html
+!/writable/session/.gitkeep
+
+/writable/uploads/*
+!/writable/uploads/index.html
+!/writable/uploads/.gitkeep
+
+/writable/debugbar/*
+!/writable/debugbar/index.html
+!/writable/debugbar/.gitkeep
+
+php_errors.log
+
+#-------------------------
+# Test Files
+#-------------------------
+/tests/coverage*
+/phpunit
+/phpunit*.xml
+/results/
+
+#-------------------------
+# IDE / Development Files
+#-------------------------
+
+# Visual Studio Code
+.vscode/
+
+# Jetbrains editors (PHPStorm, etc)
+.idea/
+*.iml
+
+# NetBeans
+/nbproject/
+/build/
+/nbbuild/
+/dist/
+/nbdist/
+/nbactions.xml
+/nb-configuration.xml
+/.nb-gradle/
+
+# Sublime Text
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+.phpintel
+
+# Modules Testing
+_modules/*
+
+# phpenv local config
+.php-version
+
+# User Guide
+/user_guide_src/build/*
+/user_guide_src/cilexer/build/*
+/user_guide_src/cilexer/dist/*
+/user_guide_src/cilexer/pycilexer.egg-info/*
+
+/api/
