@@ -127,8 +127,8 @@
                 
                 <div class="d-flex align-items-center ms-3" style="cursor: pointer;">
                     <div class="text-end me-3 d-none d-sm-block">
-                        <div class="fw-bold text-dark small" style="line-height:1.2;">Dr. Helena Vance</div>
-                        <div class="text-muted fw-bold" style="font-size: 9px; letter-spacing: 1px;">SENIOR EDUCATOR</div>
+                        <div class="fw-bold text-dark small" style="line-height:1.2;">Muhammad Ilham Maulana</div>
+                        <div class="text-muted fw-bold" style="font-size: 9px; letter-spacing: 1px;">Guru SMA/SMK</div>
                     </div>
                     <img src="https://ui-avatars.com/api/?name=Helena+Vance&background=1e3a8a&color=fff" alt="" class="rounded-circle border border-primary p-1" width="45" height="45">
                 </div>
@@ -142,7 +142,7 @@
             <div class="d-flex justify-content-between align-items-end mb-5">
                 <div>
                     <div class="text-primary fw-bold text-uppercase mb-1" style="font-size: 12px; letter-spacing: 2px;">Overview</div>
-                    <h2 class="fw-bold text-dark mb-0 display-6" style="letter-spacing:-1px;">Curator Dashboard</h2>
+                    <h2 class="fw-bold text-dark mb-0 display-6" style="letter-spacing:-1px;">Dashboard Guru</h2>
                 </div>
                 <button class="btn py-2 px-4 text-white rounded-3 fw-medium shadow-sm" style="background-color: #5c4a8a;">
                     <i class="fa-solid fa-wand-magic-sparkles me-2"></i>Quick AI Generate
@@ -195,8 +195,8 @@
                 <!-- Recent Questions -->
                 <div class="col-lg-8">
                     <div class="d-flex justify-content-between align-items-end mb-4">
-                        <h4 class="fw-bold mb-0">Recent Generated Questions</h4>
-                        <a href="#" class="text-primary fw-bold text-decoration-none small">View All Repository</a>
+                        <h4 class="fw-bold mb-0">Daftar Soal</h4>
+                        <a href="#" class="text-primary fw-bold text-decoration-none small">Lihat Semua</a>
                     </div>
                     
                     <div class="d-flex flex-column gap-4">
@@ -207,17 +207,17 @@
                                     <span class="badge bg-purple-light px-2 py-1"><i class="fa-solid fa-wand-magic-sparkles me-1" style="font-size:9px;"></i>AI SYNTHESIZED</span>
                                     <span class="text-muted" style="font-size:12px;">&bull; Biology</span>
                                 </div>
-                                <span class="text-muted" style="font-size:12px;">2 mins ago</span>
+                                <span class="text-muted" style="font-size:12px;">2 menit yang lalu</span>
                             </div>
-                            <p class="fw-medium text-dark mb-4">Identify the primary function of the Golgi apparatus in a eukaryotic cell and describe its relationship with the endoplasmic reticulum...</p>
+                            <p class="fw-medium text-dark mb-4">Jelaskan fotosintetis tumbuhan secara eksplisit</p>
                             <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-1" style="border-color:#f1f5f9!important;">
                                 <div class="d-flex align-items-center">
                                     <img src="https://ui-avatars.com/api/?name=U+O&background=random" class="rounded-circle border border-2 border-white" width="28" height="28" alt="" style="margin-right:-8px; position:relative; z-index:2;">
                                     <div class="rounded-circle border border-2 border-white bg-light text-secondary d-flex align-items-center justify-content-center" style="width:28px; height:28px; font-size:10px; font-weight:bold; position:relative; z-index:1;">+3</div>
                                 </div>
                                 <div class="d-flex gap-3">
-                                    <button class="btn btn-sm btn-link text-muted text-decoration-none p-0 hover-primary"><i class="fa-solid fa-pen-fancy me-1"></i>Refine</button>
-                                    <button class="btn btn-sm btn-link text-muted text-decoration-none p-0 text-danger-hover"><i class="fa-regular fa-trash-can me-1"></i>Dismiss</button>
+                                    <button class="btn btn-sm btn-link text-muted text-decoration-none p-0 hover-primary"><i class="fa-solid fa-pen-fancy me-1"></i>Edit</button>
+                                    <button class="btn btn-sm btn-link text-muted text-decoration-none p-0 text-danger-hover"><i class="fa-regular fa-trash-can me-1"></i>Hapus</button>
                                 </div>
                             </div>
                         </div>
@@ -227,18 +227,18 @@
                             <div class="d-flex justify-content-between align-items-center mb-3">
                                 <div class="d-flex align-items-center gap-2">
                                     <span class="badge px-2 py-1" style="background-color: #dbeafe; color: #1e40af;">HUMAN CURATED</span>
-                                    <span class="text-muted" style="font-size:12px;">&bull; World History</span>
+                                    <span class="text-muted" style="font-size:12px;">&bull; Pembelajaran Mesin</span>
                                 </div>
-                                <span class="text-muted" style="font-size:12px;">1 hour ago</span>
+                                <span class="text-muted" style="font-size:12px;">1 jam yang lalu</span>
                             </div>
-                            <p class="fw-medium text-dark mb-4">Analyze the socio-economic impacts of the Industrial Revolution on the labor class in 19th-century Britain, focusing on urbanization and legislation...</p>
+                            <p class="fw-medium text-dark mb-4">Perbandingan algorithma Machine Learning, menggunakan deep learning dengan object detection denagn algoritma Yolov8</p>
                             <div class="d-flex justify-content-between align-items-center border-top pt-3 mt-1" style="border-color:#f1f5f9!important;">
                                 <div class="d-flex align-items-center">
                                     <img src="https://ui-avatars.com/api/?name=H+V&background=random" class="rounded-circle" width="28" height="28" alt="">
                                 </div>
                                 <div class="d-flex gap-3">
-                                    <button class="btn btn-sm btn-link text-muted text-decoration-none p-0"><i class="fa-solid fa-pen-fancy me-1"></i>Refine</button>
-                                    <button class="btn btn-sm btn-link text-muted text-decoration-none p-0 text-danger-hover"><i class="fa-regular fa-trash-can me-1"></i>Dismiss</button>
+                                    <button class="btn btn-sm btn-link text-muted text-decoration-none p-0"><i class="fa-solid fa-pen-fancy me-1"></i>Edit</button>
+                                    <button class="btn btn-sm btn-link text-muted text-decoration-none p-0 text-danger-hover"><i class="fa-regular fa-trash-can me-1"></i>Hapus</button>
                                 </div>
                             </div>
                         </div>
@@ -301,17 +301,6 @@
                             </div>
                         </div>
                     </div>
-
-                    <!-- Token Quota -->
-                    <div class="card bg-white border border-warning-subtle p-4 bg-opacity-75" style="border-radius:20px;">
-                        <div class="d-flex align-items-center gap-2 mb-2">
-                            <i class="fa-solid fa-bolt text-warning fs-5"></i>
-                            <h6 class="fw-bold mb-0">Token Quota</h6>
-                        </div>
-                        <p class="text-muted small fw-medium mb-3">You have 2,450 generations remaining this billing cycle.</p>
-                        <button class="btn btn-dark w-100 rounded-3 py-2 fw-medium">Upgrade Plan</button>
-                    </div>
-
                 </div>
             </div>
             
