@@ -13,3 +13,7 @@ $routes->group('auth', function($routes){
     $routes->get('register', 'UserController::registerView');
     $routes->post('register', 'UserController::register');
 });
+
+$routes->get('/dashboard', function(){
+  return view('Dashbord');
+} );

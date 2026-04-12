@@ -16,6 +16,10 @@
                         <h5 class="card-title">Register</h5>
                         <form action="/auth/register" method="post">
                             <div class="mb-3">
+                                <label for="name" class="form-label">Name</label>
+                                <input type="text" class="form-control" id="name" name="name">
+                            </div>
+                            <div class="mb-3">
                                 <label for="username" class="form-label">Username</label>
                                 <input type="text" class="form-control" id="username" name="username">
                             </div>

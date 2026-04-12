@@ -50,6 +50,7 @@ class UserController extends BaseController
       helper(['form']);
 
       $rules = [
+          'name'     => 'required|min_length[3]',
           'username' => 'required|min_length[3]',
           'password' => 'required|min_length[6]',
       ];
@@ -70,11 +71,12 @@ class UserController extends BaseController
 
       // simpan data
       $userModel->insert([
+          'name'     => $this->request->getPost('name'),
           'username' => $this->request->getPost('username'),
           'password' => password_hash($this->request->getPost('password'), PASSWORD_DEFAULT),
       ]);
 
-      return redirect()->to('/auth/login')->with('success', 'Register berhasil');
+      return redirect()->to('/dashboard')->with('success', 'Register berhasil');
   }
 
 }

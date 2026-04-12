@@ -15,6 +15,10 @@ class Users extends Migration
                 'unsigned' => true,
                 'auto_increment' => true,
             ],
+            'name' => [
+                'type' => 'VARCHAR',
+                'constraint' => 50,
+            ],
             'username' => [
                 'type' => 'VARCHAR',
                 'constraint' => 50,
@@ -23,10 +27,6 @@ class Users extends Migration
             'password' => [
                 'type' => 'VARCHAR',
                 'constraint' => 255,
-            ],
-            'role' => [
-                'type' => 'VARCHAR',
-                'constraint' => 50,
             ],
             'created_at' => [
                 'type' => 'DATETIME',
